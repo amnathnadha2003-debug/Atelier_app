@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1002393621703",
+    "project_id": "atelier-app-3a4b3",
+    "storage_bucket": "atelier-app-3a4b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1002393621703:android:a26065790cea73867b9ae2",
+        "android_client_info": {
+          "package_name": "com.example.atelier_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDZIexTvbbh-z9XaQqxSjbJmoe3WcYwoV4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
